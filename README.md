@@ -225,7 +225,6 @@ dotnet run --project src/OpenProject.Cli -- projects list
 
 - [OpenProject API Documentation](https://www.openproject.org/docs/api/)
 - [Work package filters](https://www.openproject.org/docs/api/filters/)
-- [Megapolis IT instance](https://openproject.test.test/)
 
 ## License
 
